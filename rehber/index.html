@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Başvuru ve Randevu Rehberi | Bartın Üniversitesi Milli Teknoloji Atölyesi</title>
+<meta name="description" content="Bartın Üniversitesi Milli Teknoloji Atölyesi'ne MTA360 üzerinden başvuru ve masa randevusu alma rehberi.">
+<meta name="theme-color" content="#111E2D">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://baru-mta.github.io/rehber/">
+<meta property="og:title" content="Başvuru ve Randevu Rehberi">
+<meta property="og:description" content="Bartın Üniversitesi Milli Teknoloji Atölyesi: MTA360 başvurusu ve masa randevusu adım adım">
+<meta property="og:image" content="https://baru-mta.github.io/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(../fontlar/inter-500.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(../fontlar/inter-700.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:800;font-display:swap;src:url(../fontlar/inter-800.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:900;font-display:swap;src:url(../fontlar/inter-900.woff2) format('woff2')}
+@font-face{font-family:JBMono;font-weight:700;font-display:swap;src:url(../fontlar/jb.woff2) format('woff2')}
+
+:root{--kir:#E30613;--sol:#9aa7b7}
+*{margin:0;padding:0;box-sizing:border-box}
+html{background:#0b1420;scroll-behavior:smooth}
+body{min-height:100vh;display:flex;flex-direction:column;position:relative;overflow-x:hidden;
+ font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;-webkit-font-smoothing:antialiased;
+ background:
+  radial-gradient(120% 60% at 100% 0%,rgba(31,53,80,.95) 0%,rgba(17,30,45,0) 70%),
+  radial-gradient(90% 50% at 0% 100%,rgba(227,6,19,.12) 0%,rgba(17,30,45,0) 70%),
+  linear-gradient(180deg,#132236 0%,#111E2D 50%,#0b1420 100%);}
+body::before{content:"";position:absolute;inset:0;pointer-events:none;
+ background-image:radial-gradient(rgba(255,255,255,.07) 1.2px,transparent 1.4px);background-size:26px 26px;
+ -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.15) 55%,rgba(0,0,0,0));
+ mask-image:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.15) 55%,rgba(0,0,0,0))}
+a{color:#fff}
+.kap{position:relative;width:100%;max-width:760px;margin:0 auto;padding:22px 18px 0;flex:1}
+.geri{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;color:var(--sol);text-decoration:none}
+.geri:hover{color:#fff}
+.ust{display:flex;align-items:center;justify-content:center;padding:20px 0 22px;border-bottom:1px solid rgba(255,255,255,.14)}
+.ust img{display:block;width:auto}
+.ust .t{height:50px}
+.ust i{width:1px;height:46px;background:#fff;margin:0 17px 0 19px}
+.ust .b{height:35px}
+.kahraman{text-align:center;margin:28px 0 22px}
+.kahraman .u1{font-weight:700;font-size:13px;letter-spacing:.22em;color:#ff4b55}
+h1{font-weight:900;font-size:clamp(28px,7.4vw,40px);line-height:1.05;letter-spacing:-.035em;margin-top:10px}
+.kahraman .alt{font-weight:500;font-size:15.5px;line-height:1.55;color:var(--sol);margin:12px auto 0;max-width:34em}
+.icindekiler{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0 8px}
+.icindekiler a{display:block;padding:14px 16px;border-radius:14px;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);transition:border-color .15s,background .15s}
+.icindekiler a:hover{border-color:rgba(227,6,19,.85);background:rgba(227,6,19,.10)}
+.icindekiler small{display:block;font-weight:700;font-size:11.5px;letter-spacing:.18em;color:#ff4b55}
+.icindekiler b{display:block;font-weight:800;font-size:16.5px;margin-top:4px}
+.icindekiler span{display:block;font-weight:500;font-size:13.5px;color:var(--sol);margin-top:3px}
+.notlar{margin:18px 0 10px;padding:16px 18px;border-radius:14px;background:rgba(227,6,19,.10);border:1px solid rgba(227,6,19,.45)}
+.notlar h2{font-weight:800;font-size:16px;letter-spacing:0;margin:0 0 8px}
+.notlar ul{padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.notlar li{font-weight:500;font-size:14.5px;line-height:1.5;color:#dfe5ec}
+.notlar b{color:#fff}
+.bolumk{margin-top:38px;scroll-margin-top:16px}
+.etiket{font-weight:700;font-size:12.5px;letter-spacing:.2em;color:#ff4b55}
+h2{font-weight:900;font-size:27px;letter-spacing:-.03em;margin-top:6px}
+.balt{font-weight:500;font-size:15px;color:var(--sol);margin-top:6px}
+.adimlar{list-style:none;display:flex;flex-direction:column;gap:16px;margin-top:18px}
+.adim{padding:16px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);scroll-margin-top:16px}
+.adim .bas{display:flex;align-items:center;gap:12px}
+.adim .no{width:36px;height:36px;border-radius:11px;background:var(--kir);display:grid;place-items:center;flex:none;font-weight:900;font-size:17px;box-shadow:0 5px 14px rgba(227,6,19,.32)}
+.adim h3{font-weight:800;font-size:18.5px;letter-spacing:-.01em}
+.adim p{font-weight:500;font-size:15.5px;line-height:1.6;color:#dfe5ec;margin-top:10px}
+.adim p b{color:#fff;font-weight:700}
+figure{margin-top:12px}
+figure a{display:block}
+figure img{display:block;width:100%;height:auto;border-radius:12px;background:#fff;border:1px solid rgba(255,255,255,.2)}
+figure.dar img{max-width:420px;margin:0 auto}
+figcaption{font-weight:500;font-size:13px;color:var(--sol);margin-top:6px;text-align:center}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:34px 0 0}
+.cta a{display:inline-flex;align-items:center;gap:8px;padding:14px 20px;border-radius:14px;font-weight:800;font-size:16px;text-decoration:none}
+.cta .ana{background:var(--kir);box-shadow:0 8px 22px rgba(227,6,19,.35)}
+.cta .ikinci{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2)}
+footer{position:relative;margin-top:44px;background:linear-gradient(90deg,#C60619,#E30613 55%,#ef1d2a);
+ padding:22px 20px calc(22px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;gap:16px}
+footer img{height:46px;width:auto;display:block}
+footer i{width:1px;height:46px;background:rgba(255,255,255,.55)}
+footer p{font-weight:700;font-size:13px;line-height:1.4;letter-spacing:.02em}
+@media (max-width:520px){.icindekiler{grid-template-columns:1fr} .adim{padding:14px 12px} .adim p{font-size:15px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} .icindekiler a{transition:none}}
+</style>
+</head>
+<body>
+<main class="kap">
+ <a class="geri" href="../">‹ Ana sayfa</a>
+ <header class="ust"><img class="t" src="../img/tubitak-beyaz.svg" alt="TÜBİTAK"><i></i><img class="b" src="../img/baru-logo-beyaz.png" alt="Bartın Üniversitesi"></header>
+ <section class="kahraman">
+  <p class="u1">MİLLİ TEKNOLOJİ ATÖLYESİ</p>
+  <h1>Başvuru ve Randevu Rehberi</h1>
+  <p class="alt">Atölyemizi kullanmak için önce MTA360’tan bir kez başvurun, başvurunuz onaylanınca masa randevusu alın.</p>
+ </section>
+ <nav class="icindekiler" aria-label="Bölümler">
+  <a href="#bolum-1"><small>BÖLÜM 1</small><b>Atölyeye başvuru</b><span>8 adım, bir kez yapılır</span></a>
+  <a href="#bolum-2"><small>BÖLÜM 2</small><b>Masa randevusu</b><span>6 adım, her kullanımda</span></a>
+ </nav>
+ <aside class="notlar"><h2>Bilmeniz gerekenler</h2><ul>
+  <li>Randevu alabilmek için önce atölyemize başvurunuzun onaylanması gerekir. <b>Randevular</b> menüsü yalnızca onaylı başvurusu olanlarda görünür.</li>
+  <li>Randevular atölye ekibinin onayıyla kesinleşir.</li>
+  <li>Aynı gün için 17.30’dan sonrasını kapsayan saatler seçilemez; akşam saatleri için randevuyu en az bir gün önceden alın.</li>
+  <li>Atölyede 4 altıgen masa ve 2 çalışma masası (dörtgen masa) var.</li>
+  <li>Kullandığınız ekipmanı yerine koymak ve çalışma alanını temiz bırakmak sizin sorumluluğunuzdadır.</li>
+ </ul></aside>
+  <section class="bolumk" id="bolum-1">
+   <p class="etiket">BÖLÜM 1</p><h2>Atölyeye başvuru</h2><p class="balt">Bir kez yapılır. Başvurunuz onaylanınca randevu alabilirsiniz.</p>
+   <ol class="adimlar">
+   <li class="adim" id="adim-1"><div class="bas"><span class="no">1</span><h3>Siteye girin</h3></div>
+    <p><a href="https://mta360.tubitak.gov.tr/">mta360.tubitak.gov.tr</a> adresini açın. Hesabınız yoksa (1) <b>Hesap Oluştur</b>’a tıklayın. Hesabınız varsa e-posta ve parolanızla giriş yapıp 3. adıma geçin.</p>
+    <figure class="dar"><a href="img/01.webp" title="Büyük görmek için dokunun"><img src="img/01.webp" width="440" height="640" loading="lazy" decoding="async" alt="Siteye girin: MTA360 ekran görüntüsü"></a></figure></li>
+   <li class="adim" id="adim-2"><div class="bas"><span class="no">2</span><h3>Hesap oluşturun</h3></div>
+    <p>(1) Ad ve soyadınızı, (2) parolanızı iki kez, (3) e-posta adresinizi ve telefonunuzu yazın. (4) Cinsiyetinizi seçip (5) <b>Kaydol</b>’a basın. E-postanıza doğrulama bağlantısı gelirse tıklayın.</p>
+    <figure><a href="img/02.webp" title="Büyük görmek için dokunun"><img src="img/02.webp" width="860" height="670" loading="lazy" decoding="async" alt="Hesap oluşturun: MTA360 ekran görüntüsü"></a></figure></li>
+   <li class="adim" id="adim-3"><div class="bas"><span class="no">3</span><h3>Başvuran bilgileri</h3></div>
+    <p>Giriş yapınca profil sayfası açılır. <b>Başvuran Bilgileri</b> bölümünde (1) başvuran türünü ve (2) eğitim durumunuzu seçin, (3) okulunuzun ya da üniversitenizin adını ve (4) sınıfınızı yazın. (5) <b>Yakın Bilgisi</b> kısmına bir yakınınızın adını, yakınlık derecesini ve telefonunu girin. (6) <b>Kaydet</b>’e basın.</p>
+    <figure><a href="img/03.webp" title="Büyük görmek için dokunun"><img src="img/03.webp" width="735" height="708" loading="lazy" decoding="async" alt="Başvuran bilgileri: MTA360 ekran görüntüsü"></a></figure></li>
+   <li class="adim" id="adim-4"><div class="bas"><span class="no">4</span><h3>Kişisel bilgiler</h3></div>
+    <p>Aynı sayfada sağ üstteki <b>Profili Düzenle</b>’ye basın ve boş alanları doldurun: (1) soyad, (2) telefon, (3) T.C. kimlik numarası. (4) <b>Kaydet</b>’e basın. Bu bilgiler eksikse başvuru yapılamaz.</p>
+    <figure class="dar"><a href="img/04.webp" title="Büyük görmek için dokunun"><img src="img/04.webp" width="417" height="783" loading="lazy" decoding="async" alt="Kişisel bilgiler: MTA360 ekran görüntüsü"></a></figure></li>
+   <li class="adim" id="adim-5"><div class="bas"><span class="no">5</span><h3>Başvurularım</h3></div>
+    <p>(1) Sol menüden <b>Başvurularım</b>’a girin. (2) Sağ üstteki <b>Yeni Başvuru</b>’ya basın. Telefonda menü, sol üstteki üç çizgi simgesinden açılır.</p>
+    <figure><a href="img/05.webp" title="Büyük görmek için dokunun"><img src="img/05.webp" width="1438" height="570" loading="lazy" decoding="async" alt="Başvurularım: MTA360 ekran görüntüsü"></a></figure></li>
+   <li class="adim" id="adim-6"><div class="bas"><span class="no">6</span><h3>Atölyeyi seçin</h3></div>
+    <p>(1) Atölye olarak <b>Bartın Üniversitesi Milli Teknoloji Atölyesi - Bartın</b>’ı seçin. (2) Cinsiyetinizi seçin. Ad, soyad, e-posta, telefon, kimlik ve okul bilgileri profilinizden kendiliğinden gelir; yalnızca kontrol edin.</p>
+    <figure><a href="img/06.webp" title="Büyük görmek için dokunun"><img src="img/06.webp" width="940" height="640" loading="lazy" decoding="async" alt="Atölyeyi seçin: MTA360 ekran görüntüsü"></a></figure></li>
+   <li class="adim" id="adim-7"><div class="bas"><span class="no">7</span><h3>Proje bilgileri</h3></div>
+    <p>Formu aşağı kaydırın. (1) Bir proje başlığı yazın. (2) <b>Atölye Kullanım Nedeni</b> kutusuna atölyeyi neden kullanmak istediğinizi en az 50 karakterle yazın. (3) KVKK kutucuğunu işaretleyip (4) <b>Başvuru Yap</b>’a basın.</p>
+    <figure><a href="img/07.webp" title="Büyük görmek için dokunun"><img src="img/07.webp" width="940" height="752" loading="lazy" decoding="async" alt="Proje bilgileri: MTA360 ekran görüntüsü"></a></figure></li>
+   <li class="adim" id="adim-8"><div class="bas"><span class="no">8</span><h3>Onayı bekleyin</h3></div>
+    <p>Başvurunuzu atölye ekibi inceler. (1) Listede durum <b>Onaylandı</b> olunca (2) sayfayı yenileyin; sol menüde <b>Randevular</b> bölümü açılır.</p>
+    <figure><a href="img/08.webp" title="Büyük görmek için dokunun"><img src="img/08.webp" width="1438" height="570" loading="lazy" decoding="async" alt="Onayı bekleyin: MTA360 ekran görüntüsü"></a></figure></li>
+   </ol>
+  </section>
+  <section class="bolumk" id="bolum-2">
+   <p class="etiket">BÖLÜM 2</p><h2>Masa randevusu</h2><p class="balt">Atölyeyi her kullanmak istediğinizde randevu alın.</p>
+   <ol class="adimlar">
+   <li class="adim" id="adim-9"><div class="bas"><span class="no">9</span><h3>Yeni randevu</h3></div>
+    <p>(1) Sol menüden <b>Randevular › Yeni Randevu</b>’ya girin. (2) <b>Kullanım Türü</b>’nde tek başınıza çalışacaksanız <b>Bireysel</b>’i, takımca çalışacaksanız <b>Takım Olarak Kullanım</b>’ı seçin.</p>
+    <figure><a href="img/09.webp" title="Büyük görmek için dokunun"><img src="img/09.webp" width="1438" height="650" loading="lazy" decoding="async" alt="Yeni randevu: MTA360 ekran görüntüsü"></a></figure></li>
+   <li class="adim" id="adim-10"><div class="bas"><span class="no">10</span><h3>Tarih ve masa</h3></div>
+    <p>Sayfayı aşağı kaydırın. (1) <b>Randevu Tarihi</b>’ni seçin. (2) <b>Çalışma Alanı Seçimi</b>’nde <b>Altıgen Masa</b> ya da <b>Çalışma Masası</b> kutusunu işaretleyin; dörtgen masaların sistemdeki adı Çalışma Masası. (3) Aynı gün için 17.30’dan sonrasını kapsayan saatler seçilemez. Yarışma Bilgileri bölümünü boş bırakabilirsiniz.</p>
+    <figure><a href="img/10.webp" title="Büyük görmek için dokunun"><img src="img/10.webp" width="1140" height="438" loading="lazy" decoding="async" alt="Tarih ve masa: MTA360 ekran görüntüsü"></a></figure></li>
+   <li class="adim" id="adim-11"><div class="bas"><span class="no">11</span><h3>Saat seçimi</h3></div>
+    <p>Masayı işaretleyince altında saat kutuları açılır. (1) Önce başlangıç, sonra bitiş saatine tıklayın; aradaki saatler kendiliğinden seçilir. Yalnızca bir saat için aynı kutuya iki kez tıklayın. (2) <b>Seçilen zaman dilimi</b> yazısını görmüyorsanız saat seçilmemiştir.</p>
+    <figure><a href="img/11.webp" title="Büyük görmek için dokunun"><img src="img/11.webp" width="1140" height="302" loading="lazy" decoding="async" alt="Saat seçimi: MTA360 ekran görüntüsü"></a><figcaption>Görselde örnek bir saat seçimi gösteriliyor.</figcaption></figure></li>
+   <li class="adim" id="adim-12"><div class="bas"><span class="no">12</span><h3>Kullanım gerekçesi</h3></div>
+    <p>(1) Gerekçeyi seçin: Elektronik, Mekanik, Cihaz Kullanımı ya da Diğer. (2) Diğer’i seçtiyseniz amacınızı kısaca yazın. (3) Cihaz kullanmayacaksanız <b>Cihaz Kullanılmayacak</b> işaretli kalsın.</p>
+    <figure><a href="img/12.webp" title="Büyük görmek için dokunun"><img src="img/12.webp" width="1140" height="450" loading="lazy" decoding="async" alt="Kullanım gerekçesi: MTA360 ekran görüntüsü"></a></figure></li>
+   <li class="adim" id="adim-13"><div class="bas"><span class="no">13</span><h3>Onaylar ve gönderme</h3></div>
+    <p>(1) Sayfanın sonundaki iki onay kutusunu işaretleyin. (2) <b>Randevu Oluştur</b>’a basın.</p>
+    <figure><a href="img/13.webp" title="Büyük görmek için dokunun"><img src="img/13.webp" width="1140" height="590" loading="lazy" decoding="async" alt="Onaylar ve gönderme: MTA360 ekran görüntüsü"></a></figure></li>
+   <li class="adim" id="adim-14"><div class="bas"><span class="no">14</span><h3>Randevunuzu takip edin</h3></div>
+    <p>Randevunuz <b>Randevular › Randevularım</b> sayfasında (1) önce <b>Onay Bekliyor</b> olarak görünür, (2) atölye ekibi onaylayınca <b>Onaylandı</b> olur.</p>
+    <figure><a href="img/14.webp" title="Büyük görmek için dokunun"><img src="img/14.webp" width="1188" height="560" loading="lazy" decoding="async" alt="Randevunuzu takip edin: MTA360 ekran görüntüsü"></a></figure></li>
+   </ol>
+  </section>
+ <div class="cta"><a class="ana" href="https://mta360.tubitak.gov.tr/">MTA360’a git ›</a><a class="ikinci" href="../">Ana sayfaya dön</a></div>
+</main>
+<footer><img src="../img/mta-beyaz.svg" alt="Milli Teknoloji Atölyeleri"><i></i><p>Bartın Üniversitesi<br>Milli Teknoloji Atölyesi</p></footer>
+</body>
+</html>
