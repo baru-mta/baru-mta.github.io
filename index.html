@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bartın Üniversitesi Milli Teknoloji Atölyesi | Sosyal Medya</title>
+<meta name="description" content="Bartın Üniversitesi Milli Teknoloji Atölyesi'nin sosyal medya hesapları ve WhatsApp duyuru kanalı.">
+<meta name="theme-color" content="#111E2D">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://baru-mta.github.io/">
+<meta property="og:title" content="Bartın Üniversitesi Milli Teknoloji Atölyesi">
+<meta property="og:description" content="Sosyal medya hesaplarımız ve WhatsApp duyuru kanalımız">
+<meta property="og:image" content="https://baru-mta.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(fontlar/inter-500.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(fontlar/inter-700.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:800;font-display:swap;src:url(fontlar/inter-800.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:900;font-display:swap;src:url(fontlar/inter-900.woff2) format('woff2')}
+@font-face{font-family:JBMono;font-weight:700;font-display:swap;src:url(fontlar/jb.woff2) format('woff2')}
+
+:root{--kir:#E30613;--sol:#9aa7b7}
+*{margin:0;padding:0;box-sizing:border-box}
+html{background:#0b1420}
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;position:relative;overflow-x:hidden;
+ font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;-webkit-font-smoothing:antialiased;
+ background:
+  radial-gradient(120% 60% at 100% 0%,rgba(31,53,80,.95) 0%,rgba(17,30,45,0) 70%),
+  radial-gradient(90% 50% at 0% 100%,rgba(227,6,19,.12) 0%,rgba(17,30,45,0) 70%),
+  linear-gradient(180deg,#132236 0%,#111E2D 50%,#0b1420 100%);}
+body::before{content:"";position:absolute;inset:0;pointer-events:none;
+ background-image:radial-gradient(rgba(255,255,255,.07) 1.2px,transparent 1.4px);background-size:26px 26px;
+ -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.15) 55%,rgba(0,0,0,0));
+ mask-image:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.15) 55%,rgba(0,0,0,0))}
+.yildiz{position:absolute;right:-110px;top:70px;width:500px;opacity:.07;pointer-events:none}
+.kap{position:relative;width:100%;max-width:520px;margin:0 auto;padding:30px 20px 0;flex:1}
+.ust{display:flex;align-items:center;justify-content:center;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.14)}
+.ust img{display:block;width:auto}
+.ust .t{height:58px}
+.ust i{width:1px;height:54px;background:#fff;margin:0 19px 0 21px}
+.ust .b{height:41px}
+.kahraman{text-align:center;margin:30px 0 26px}
+.kahraman p.ust1{font-weight:700;font-size:13px;letter-spacing:.22em;color:#ff4b55}
+h1{font-weight:900;font-size:clamp(29px,8.4vw,36px);line-height:1.04;letter-spacing:-.035em;margin-top:10px}
+.kahraman p.alt{font-weight:500;font-size:15.5px;line-height:1.5;color:var(--sol);margin:12px auto 0;max-width:30em}
+.liste{display:flex;flex-direction:column;gap:12px}
+.dugme{display:flex;align-items:center;gap:14px;padding:11px 14px 11px 11px;border-radius:16px;color:#fff;text-decoration:none;
+ background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);transition:border-color .15s,background .15s,box-shadow .15s,transform .15s}
+.dugme:hover{border-color:rgba(227,6,19,.85);background:rgba(227,6,19,.10);box-shadow:0 0 24px rgba(227,6,19,.22)}
+.dugme:active{transform:scale(.985)}
+.dugme:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.ik{width:48px;height:48px;border-radius:13px;background:var(--kir);display:grid;place-items:center;flex:none;box-shadow:0 6px 18px rgba(227,6,19,.32)}
+.ik svg{width:25px;height:25px;fill:#fff;display:block}
+.ik-nsosyal svg{width:21px;height:21px}
+.ad{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.ad b{font-weight:800;font-size:17px;letter-spacing:-.01em}
+.ad small{font-weight:500;font-size:14px;color:var(--sol);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ad small.el{font-family:JBMono,ui-monospace,monospace;font-weight:700;font-size:13.5px}
+.ok svg{width:20px;height:20px;fill:none;stroke:#9aa7b7;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;display:block}
+.dugme:hover .ok svg{stroke:#fff}
+footer{position:relative;margin-top:40px;background:linear-gradient(90deg,#C60619,#E30613 55%,#ef1d2a);
+ padding:22px 20px calc(22px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;gap:16px}
+footer img{height:46px;width:auto;display:block}
+footer i{width:1px;height:46px;background:rgba(255,255,255,.55)}
+footer p{font-weight:700;font-size:13px;line-height:1.4;letter-spacing:.02em}
+@media (prefers-reduced-motion:reduce){.dugme{transition:none}}
+</style>
+</head>
+<body>
+<svg class="yildiz" viewBox="140 0 36 22" aria-hidden="true"><path d="M146.29 21.0443H161.767L174.201 17.0026L161.762 12.9704L161.724 0L154.012 10.4818L141.554 6.50659L149.228 17.0169L146.29 21.0443Z" fill="#E30613"/></svg>
+<main class="kap">
+ <header class="ust"><img class="t" src="img/tubitak-beyaz.svg" alt="TÜBİTAK"><i></i><img class="b" src="img/baru-logo-beyaz.png" alt="Bartın Üniversitesi"></header>
+ <section class="kahraman">
+  <p class="ust1">BARTIN ÜNİVERSİTESİ</p>
+  <h1>Milli Teknoloji Atölyesi</h1>
+  <p class="alt">Eğitim, etkinlik ve duyurularımızı takip edin.</p>
+ </section>
+ <nav class="liste" aria-label="Sosyal medya hesapları">
+  <a class="dugme" href="https://www.instagram.com/baru_mta/"><span class="ik ik-instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><span class="ad"><b>Instagram</b><small class=el>@baru_mta</small></span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+  <a class="dugme" href="https://whatsapp.com/channel/0029VbD5jCP11ulQ6A6eHL0L"><span class="ik ik-whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span><span class="ad"><b>WhatsApp Kanalı</b><small>Duyuru kanalımız</small></span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+  <a class="dugme" href="https://x.com/baru_mta"><span class="ik ik-x"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></span><span class="ad"><b>X</b><small class=el>@baru_mta</small></span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+  <a class="dugme" href="https://nsosyal.com/baru_mta"><span class="ik ik-nsosyal"><svg viewBox="0 0 575 574" aria-hidden="true"><path d="M171.226 0.078125H0V573.751H171.226V0.078125Z"/><path d="M76.1875 0.0782019L191.016 300.603L275.573 520.404C289.183 552.162 326.104 573.751 367.482 573.751H501.631C538.082 573.751 574.142 535.579 574.142 494.748V0H402.917V323.053L398.458 311.632L278.858 0H76.1875V0.0782019Z"/></svg></span><span class="ad"><b>NSosyal</b><small class=el>@baru_mta</small></span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+  <a class="dugme" href="https://www.facebook.com/profile.php?id=61597245891105"><span class="ik ik-facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span><span class="ad"><b>Facebook</b><small>Bartın Üniversitesi MTA</small></span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+  <a class="dugme" href="https://www.linkedin.com/company/baru-mta/"><span class="ik ik-linkedin"><svg viewBox="0 0 448 512" aria-hidden="true"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></span><span class="ad"><b>LinkedIn</b><small class=el>baru-mta</small></span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+  <a class="dugme" href="https://www.threads.com/@baru_mta"><span class="ik ik-threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></span><span class="ad"><b>Threads</b><small class=el>@baru_mta</small></span><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+ </nav>
+</main>
+<footer><img src="img/mta-beyaz.svg" alt="Milli Teknoloji Atölyeleri"><i></i><p>Bartın Üniversitesi<br>Milli Teknoloji Atölyesi</p></footer>
+</body>
+</html>
